@@ -92,3 +92,24 @@ GitHub: [My GitHub Profile](https://github.com/)
 
 *This project was developed as part of my Data Analytics portfolio to demonstrate practical skills in data preparation, SQL analysis, business intelligence, and data visualization.*# Ecommerce-Business-Intelligence
 End-to-end E-Commerce Data Analytics project using Python, SQL and Power BI.
+---
+
+## 🖼️ Power BI Dashboard Previews
+
+### 1. Executive Overview
+![Executive Overview](<screen shots/Overview.png>)
+
+### 2. Customer Analytics
+![Customer Analytics](<screen shots/Customer Analysis.png>)
+
+### 3. Monthly Sales Analysis
+![Monthly Sales](<screen shots/MONTH DASH.png>)
+
+### 4. Product Performance
+![Product Performance](<screen shots/PRODUCT DASH.png>)
+
+### 5. Geography Analysis
+![Geography Analysis](<screen shots/GEOGRAPHY DASH.png>)
+
+### 6. Seller & Delivery Analysis
+![Seller & Delivery](<screen shots/SELLER.png>)
