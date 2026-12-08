@@ -1,0 +1,340 @@
+Project 1: E-Commerce Revenue Intelligence & Customer Profitability Platform
+Data Analyst
+ Portfolio Project 1
+
+1. Project overview
+Project name: E-Commerce Revenue Intelligence & Customer Profitability Platform
+
+Project type: End-to-end Business Intelligence and Data Analytics project.
+
+Industry: E-Commerce / Retail.
+
+Project objective: Build an analytics platform that helps an e-commerce company understand its revenue, customers, products, orders, payment patterns and business performance.
+
+The platform will use Python for data cleaning, SQL for business analysis, PostgreSQL for data storage, Power BI for dashboards and a web application for presenting insights.
+2. Real-world business problem
+E-commerce companies generate large amounts of data from customers, orders, products, payments and reviews.
+
+Business managers need answers to questions such as:
+- Which products generate the highest sales?
+- Which states or cities generate the most revenue?
+- Which customers purchase frequently?
+- Which customers are becoming inactive?
+- What is the average order value?
+- Which product categories perform poorly?
+- How many orders are delivered, cancelled or delayed?
+- What is the customer retention rate?
+- Which sellers contribute the most to sales?
+Without proper analysis, businesses may struggle to identify revenue opportunities and customer behaviour patterns.
+
+Our solution: Develop a centralized analytics platform that converts raw e-commerce data into meaningful business insights.
+3. Business users
+Business user	Responsibilities
+Sales Manager	Monitor sales and revenue
+Marketing Manager	Understand customer behaviour
+Operations Manager	Monitor order and delivery performance
+Product Manager	Identify product performance
+Business Management Team	Make strategic decisions
+
+4. Project objectives
+1. Collect and combine multiple e-commerce datasets.
+2. Clean and transform raw data.
+3. Store processed data in PostgreSQL.
+4. Perform advanced SQL analysis.
+5. Identify customer purchasing patterns.
+6. Perform RFM customer segmentation.
+7. Calculate customer lifetime value proxies where supported by available data.
+8. Analyse product and category performance.
+9. Build interactive Power BI dashboards.
+10. Develop a website to present business insights.
+11. Deploy the completed application.
+5. Skills required
+Category	Skills
+Programming	Python
+Data analysis	Pandas, NumPy
+Database	SQL, PostgreSQL
+Visualization	Power BI, DAX
+Statistics	Descriptive statistics, trend analysis
+Business analytics	KPI analysis, RFM, retention
+Web development	Streamlit, optional FastAPI
+Version control	Git, GitHub
+Deployment	Cloud hosting
+
+6. Tools, technologies and libraries
+Tool	Purpose
+Python	Data processing
+VS Code	Development environment
+Jupyter Notebook	Exploratory analysis
+Pandas	Data cleaning
+NumPy	Numerical calculations
+Matplotlib	Visualizations
+Seaborn	Statistical visualizations
+PostgreSQL	Database
+pgAdmin	Database management
+SQLAlchemy	Python–database connection
+Power BI Desktop	Interactive dashboards
+DAX	Measures and KPIs
+Streamlit	Web application
+FastAPI	Optional backend API
+Git	Version control
+GitHub	Code repository
+Render or similar hosting	Deployment
+
+7. Dataset collection
+Primary dataset
+Olist Brazilian E-Commerce Public Dataset
+
+Source: Download Olist dataset from Kaggle
+
+This dataset contains multiple related CSV files.
+Dataset	Information
+Customers	Customer information
+Orders	Order details and timestamps
+Order Items	Products included in orders
+Products	Product categories and attributes
+Payments	Payment information
+Reviews	Customer reviews
+Sellers	Seller information
+Geolocation	Geographic information
+
+Optional dataset: UCI Online Retail dataset.
+
+Important: Olist is historical data, not live transaction data. It does not provide complete product costs, operating expenses or advertising spend. Therefore, we will analyse sales and revenue-related metrics, not claim actual net profit or marketing ROI.
+8. Business requirements
+Functional requirements
+- Import CSV datasets.
+- Validate incoming data.
+- Remove duplicate records.
+- Handle missing values.
+- Standardize date and category fields.
+- Store clean data in PostgreSQL.
+- Generate business KPIs.
+- Perform customer segmentation.
+- Generate product and regional reports.
+- Display interactive dashboards.
+- Allow users to filter and explore business data.
+Non-functional requirements
+- Data accuracy.
+- Reliable database connections.
+- Good dashboard performance.
+- Secure database credentials.
+- Maintainable code.
+- Reproducible analysis.
+- Clear documentation.
+9. System architecture
+
+
+
+
+
+
+
+linkedin.com
+
+
+Architecture flow:
+1. Data collection from Kaggle.
+2. Raw CSV storage.
+3. Python-based data cleaning.
+4. Data transformation.
+5. PostgreSQL database loading.
+6. SQL-based business analysis.
+7. Power BI dashboard development.
+8. Website development.
+9. Testing and deployment.
+10. Database design
+We will create a PostgreSQL database named:
+
+ecommerce_analytics
+
+Proposed tables:
+- customers
+- orders
+- order_items
+- products
+- payments
+- reviews
+- sellers
+- geolocation
+Relationships:
+- One customer can place multiple orders.
+- One order can contain multiple order items.
+- One product can appear in multiple order items.
+- One order can have payment records.
+- One order can have review information.
+We will create appropriate primary keys, foreign keys and indexes.
+11. Data cleaning and transformation
+Using Python and Pandas:
+1. Load all CSV files.
+2. Inspect rows and columns.
+3. Identify missing values.
+4. Check duplicate records.
+5. Validate data types.
+6. Convert date columns.
+7. Standardize category values.
+8. Check invalid order records.
+9. Validate relationships between datasets.
+10. Export cleaned datasets.
+12. SQL analysis
+We will write SQL queries to answer real business questions.
+
+Analysis areas:
+- Monthly revenue trends.
+- Yearly sales performance.
+- Average order value.
+- Top-selling products.
+- Revenue by product category.
+- Revenue by geographic region.
+- Customer purchase frequency.
+- Repeat customer analysis.
+- Delivery performance.
+- Payment method distribution.
+- Customer review analysis.
+- RFM segmentation.
+- Customer retention cohorts.
+Example KPI:
+\[
+AOV=\frac{\text{Total Sales}}{\text{Number of Orders}}
+\]
+
+We will ensure each metric uses the correct order status and business definition.
+13. Customer analytics
+We will implement:
+
+RFM analysis
+- Recency: How recently did the customer purchase?
+- Frequency: How often did the customer purchase?
+- Monetary: How much did the customer spend?
+Customer segments can include:
+- Champions.
+- Loyal Customers.
+- Potential Loyalists.
+- At Risk.
+- Hibernating Customers.
+- New Customers.
+We will also analyse repeat purchases and cohort retention.
+14. Product and revenue analytics
+We will identify:
+- Top 10 products by sales.
+- Top categories by revenue.
+- Low-performing categories.
+- Average product price.
+- Monthly revenue growth.
+- Sales by seller.
+- Order cancellation trends.
+- Payment distribution.
+15. Power BI dashboard
+
+
+
+
+
+
+
+github.com
+
+
+Dashboard pages:
+Page	Dashboard content
+Executive Overview	Revenue, orders, AOV, monthly trends
+Customer Analytics	New customers, repeat customers, RFM
+Product Analytics	Top products, categories, sellers
+Order Analytics	Order status and delivery performance
+Geographic Analytics	State-wise and city-wise sales
+Payment Analytics	Payment methods and instalments
+
+16. Website development
+We will create a professional analytics website.
+
+Pages:
+1. Home page.
+2. Business overview.
+3. Sales analytics.
+4. Customer analytics.
+5. Product analytics.
+6. Order analytics.
+7. Dashboard page.
+8. Project documentation page.
+Frontend: Streamlit initially.
+
+Backend: Python, with FastAPI optional.
+
+Database: PostgreSQL.
+17. API development
+Optional FastAPI endpoints:
+Endpoint	Purpose
+/api/summary	Business summary
+/api/revenue	Revenue metrics
+/api/customers	Customer information
+/api/products	Product performance
+/api/orders	Order analytics
+/api/segments	Customer segments
+
+18. Testing and validation
+- Validate CSV records.
+- Test database connections.
+- Check primary and foreign keys.
+- Compare SQL totals with Python calculations.
+- Validate dashboard KPIs.
+- Test filters.
+- Test API endpoints.
+- Test website navigation.
+- Check missing and duplicate records.
+19. GitHub repository structure
+ecommerce-revenue-intelligence/
+│
+├── data/
+│   ├── raw/
+│   ├── processed/
+│   └── samples/
+│
+├── notebooks/
+│   ├── 01_data_exploration.ipynb
+│   ├── 02_data_cleaning.ipynb
+│   └── 03_customer_analysis.ipynb
+│
+├── src/
+│   ├── ingestion/
+│   ├── cleaning/
+│   ├── transformation/
+│   └── analytics/
+│
+├── sql/
+│   ├── schema.sql
+│   ├── kpi_queries.sql
+│   └── customer_analysis.sql
+│
+├── dashboard/
+├── app/
+├── api/
+├── tests/
+├── docs/
+├── requirements.txt
+├── .env.example
+├── .gitignore
+└── README.md
+
+
+20. Deployment
+- Host the application using a suitable cloud platform.
+- Use a hosted PostgreSQL database.
+- Store credentials in environment variables.
+- Publish source code on GitHub.
+- Publish Power BI screenshots or a report link.
+- Add project architecture and documentation to the README.
+21. Final deliverables
+1. Cleaned datasets.
+2. Python notebooks.
+3. SQL scripts.
+4. PostgreSQL database.
+5. Business KPI analysis.
+6. Customer segmentation analysis.
+7. Power BI dashboard.
+8. Analytics website.
+9. API endpoints.
+10. Test cases and results.
+11. GitHub repository.
+12. Deployed application.
+13. Project documentation.
+Project 1 complete as a documentation plan
+This is the first project we will implement. We will not move to Project 2 until Project 1 is developed and tested.
