@@ -12,7 +12,7 @@ st.set_page_config(
 )
 
 BASE_PATH = Path(__file__).resolve().parent
-DATA_FILE = BASE_PATH / "data" / "deployment" / "deployment_data.csv"
+DATA_FILE = BASE_PATH / "deployment" / "deployment_data.csv"
 
 # Load deployment dataset
 @st.cache_data
